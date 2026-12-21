@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/eb-garamond": "^5.3.1",
+    "@fontsource/inter": "^5.3.2"
+  }
+}
