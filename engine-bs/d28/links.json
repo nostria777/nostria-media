@@ -1,0 +1,642 @@
+[
+{
+"t": "PRESKOČI NA SADRŽAJ",
+"h": "https://travelcentar.ba/#tc-main",
+"y": -76,
+"x": 12,
+"w": 226,
+"hh": 44
+},
+{
+"t": "",
+"h": "https://travelcentar.ba/",
+"y": 17,
+"x": 20,
+"w": 104,
+"hh": 44
+},
+{
+"t": "ZATRAŽI PONUDU",
+"h": "https://travelcentar.ba/kontakt/",
+"y": 17,
+"x": 172,
+"w": 150,
+"hh": 44
+},
+{
+"t": "",
+"h": "https://travelcentar.ba/ponuda/",
+"y": -659,
+"x": 40,
+"w": 310,
+"hh": 65
+},
+{
+"t": "",
+"h": "https://travelcentar.ba/poslovna-putovanja/",
+"y": -594,
+"x": 40,
+"w": 310,
+"hh": 65
+},
+{
+"t": "",
+"h": "https://travelcentar.ba/skola/",
+"y": -529,
+"x": 40,
+"w": 310,
+"hh": 65
+},
+{
+"t": "",
+"h": "https://travelcentar.ba/blog/",
+"y": -464,
+"x": 40,
+"w": 310,
+"hh": 65
+},
+{
+"t": "",
+"h": "https://travelcentar.ba/o-nama/",
+"y": -399,
+"x": 40,
+"w": 310,
+"hh": 65
+},
+{
+"t": "",
+"h": "https://travelcentar.ba/kontakt/",
+"y": -334,
+"x": 40,
+"w": 310,
+"hh": 65
+},
+{
+"t": "",
+"h": "https://travelcentar.ba/en/",
+"y": -245,
+"x": 103,
+"w": 44,
+"hh": 44
+},
+{
+"t": "POGLEDAJ PONUDU",
+"h": "https://travelcentar.ba/#ponuda",
+"y": 489,
+"x": 20,
+"w": 201,
+"hh": 44
+},
+{
+"t": "WHATSAPP +387 61 138 555",
+"h": "https://wa.me/38761138555",
+"y": 545,
+"x": 20,
+"w": 252,
+"hh": 44
+},
+{
+"t": "Turkish Airlines promocija – povratne aviokarte iz",
+"h": "https://travelcentar.ba/ponuda/turkish-airlines-promocija-povratne-aviokarte-iz-sarajeva/",
+"y": 715,
+"x": 45,
+"w": 300,
+"hh": 64
+},
+{
+"t": "CIJELA PONUDA",
+"h": "https://travelcentar.ba/ponuda/",
+"y": 1517,
+"x": 20,
+"w": 174,
+"hh": 44
+},
+{
+"t": "Avio karte Sarajevo – Doha – Sarajevo, Turkish Air",
+"h": "https://travelcentar.ba/ponuda/avio-karte-sarajevo-doha-turkish-airlines/",
+"y": 2067,
+"x": 45,
+"w": 293,
+"hh": 74
+},
+{
+"t": "Avio karte Sarajevo – Istanbul – Sarajevo, Turkish",
+"h": "https://travelcentar.ba/ponuda/avio-karte-sarajevo-istanbul-turkish-airlines/",
+"y": 2624,
+"x": 45,
+"w": 299,
+"hh": 74
+},
+{
+"t": "Avio karte Sarajevo – Maldivi, Turkish Airlines, j",
+"h": "https://travelcentar.ba/ponuda/avio-karte-sarajevo-maldivi-januar-turkish-airlines/",
+"y": 3182,
+"x": 45,
+"w": 297,
+"hh": 74
+},
+{
+"t": "Avio karte Sarajevo – Sydney, Turkish Airlines, od",
+"h": "https://travelcentar.ba/ponuda/avio-karte-sarajevo-sydney-turkish-airlines/",
+"y": 3739,
+"x": 45,
+"w": 296,
+"hh": 49
+},
+{
+"t": "Avio karte Sarajevo – Melbourne, Turkish Airlines,",
+"h": "https://travelcentar.ba/ponuda/avio-karte-sarajevo-melbourne-turkish-airlines/",
+"y": 4271,
+"x": 45,
+"w": 285,
+"hh": 74
+},
+{
+"t": "Avio karte Sarajevo – New York, Turkish Airlines, ",
+"h": "https://travelcentar.ba/ponuda/avio-karte-sarajevo-new-york-turkish-airlines/",
+"y": 4829,
+"x": 45,
+"w": 263,
+"hh": 74
+},
+{
+"t": "Avio karte Sarajevo – Miami, Turkish Airlines, od ",
+"h": "https://travelcentar.ba/ponuda/avio-karte-sarajevo-miami-turkish-airlines/",
+"y": 5386,
+"x": 45,
+"w": 288,
+"hh": 49
+},
+{
+"t": "Avio karte Sarajevo – Atina, Turkish Airlines, od ",
+"h": "https://travelcentar.ba/ponuda/avio-karte-sarajevo-atina-turkish-airlines/",
+"y": 5919,
+"x": 45,
+"w": 278,
+"hh": 49
+},
+{
+"t": "Avio karte Sarajevo – Dubai, Turkish Airlines, od ",
+"h": "https://travelcentar.ba/ponuda/avio-karte-sarajevo-dubai-turkish-airlines/",
+"y": 6451,
+"x": 45,
+"w": 282,
+"hh": 49
+},
+{
+"t": "Avio karte Sarajevo – Maldivi, Turkish Airlines, o",
+"h": "https://travelcentar.ba/ponuda/avio-karte-sarajevo-maldivi-turkish-airlines/",
+"y": 6984,
+"x": 45,
+"w": 295,
+"hh": 49
+},
+{
+"t": "Avio karte Sarajevo – Istanbul – Sarajevo, Pegasus",
+"h": "https://travelcentar.ba/ponuda/avio-karte-sarajevo-istanbul-pegasus/",
+"y": 7516,
+"x": 45,
+"w": 299,
+"hh": 74
+},
+{
+"t": "TUI BLUE hoteli 4★ – Makarska i Koločep, ljeto 202",
+"h": "https://travelcentar.ba/ponuda/tui-blue-makarska-kolocep-ljeto-2027/",
+"y": 8074,
+"x": 45,
+"w": 254,
+"hh": 74
+},
+{
+"t": "Doček Nove godine u Dubrovniku – Valamar Lacroma H",
+"h": "https://travelcentar.ba/ponuda/docek-nove-godine-2027-dubrovnik-valamar-lacroma/",
+"y": 8631,
+"x": 45,
+"w": 225,
+"hh": 74
+},
+{
+"t": "Nike sportski kampovi – Engleska, ljeto 2027.",
+"h": "https://travelcentar.ba/ponuda/nike-sportski-kampovi-engleska-2027/",
+"y": 9210,
+"x": 45,
+"w": 244,
+"hh": 49
+},
+{
+"t": "Rani booking: Cavtat – Remisens Epidaurus 3★ i Alb",
+"h": "https://travelcentar.ba/ponuda/rani-booking-cavtat-remisens-epidaurus-albatros-ljeto-2027/",
+"y": 9743,
+"x": 45,
+"w": 256,
+"hh": 74
+},
+{
+"t": "Rani booking: Antalijska regija – ljeto 2027.",
+"h": "https://travelcentar.ba/ponuda/rani-booking-antalijska-regija-ljeto-2027/",
+"y": 10300,
+"x": 45,
+"w": 248,
+"hh": 49
+},
+{
+"t": "Karibi – tropski raj koji čeka da ga otkrijete",
+"h": "https://travelcentar.ba/ponuda/karibi-tropski-raj-koji-ceka-da-ga-otkrijete/",
+"y": 10832,
+"x": 45,
+"w": 279,
+"hh": 49
+},
+{
+"t": "Pinadria Camping Resort 5★ – ljeto 2027. u Baškoj ",
+"h": "https://travelcentar.ba/ponuda/pinadria-camping-resort-ljeto-2027-baska-voda/",
+"y": 11365,
+"x": 45,
+"w": 293,
+"hh": 49
+},
+{
+"t": "Od Mostara do Sarajeva – putovanje kroz najljepše ",
+"h": "https://travelcentar.ba/ponuda/od-mostara-do-sarajeva-putovanje-kroz-najljepse-predjele-hercegovine/",
+"y": 11923,
+"x": 45,
+"w": 254,
+"hh": 74
+},
+{
+"t": "Mostar i pet bisera Hercegovine – jednodnevni izle",
+"h": "https://travelcentar.ba/ponuda/mostar-i-pet-bisera-hercegovine-jednodnevni-izlet-iz-sarajeva/",
+"y": 12513,
+"x": 45,
+"w": 278,
+"hh": 74
+},
+{
+"t": "Sarajevo kroz historiju – opsada Sarajeva i raspad",
+"h": "https://travelcentar.ba/ponuda/sarajevo-kroz-historiju-opsada-sarajeva-i-raspad-jugoslavije/",
+"y": 13102,
+"x": 45,
+"w": 251,
+"hh": 74
+},
+{
+"t": "Rixos Premium Dubrovnik 5★ – zimski wellness odmor",
+"h": "https://travelcentar.ba/ponuda/rixos-premium-dubrovnik-zimski-wellness-odmor/",
+"y": 13692,
+"x": 45,
+"w": 286,
+"hh": 49
+},
+{
+"t": "Rixos Premium Dubrovnik 5★ – luksuzni zimski viken",
+"h": "https://travelcentar.ba/ponuda/rixos-premium-dubrovnik-luksuzni-zimski-vikend/",
+"y": 14224,
+"x": 45,
+"w": 284,
+"hh": 49
+},
+{
+"t": "Vaš januar na Maldivima – 7 noći na lokalnim ostrv",
+"h": "https://travelcentar.ba/ponuda/vas-januar-na-maldivima-7-noci/",
+"y": 14756,
+"x": 45,
+"w": 281,
+"hh": 49
+},
+{
+"t": "Jesen i zima u Makarskoj – Valamar Meteor Hotel 4★",
+"h": "https://travelcentar.ba/ponuda/jesen-i-zima-u-makarskoj-valamar-meteor-hotel/",
+"y": 15289,
+"x": 45,
+"w": 269,
+"hh": 49
+},
+{
+"t": "Čarobna zima u Dubrovniku – Valamar Lacroma Hotel ",
+"h": "https://travelcentar.ba/ponuda/carobna-zima-u-dubrovniku-valamar-lacroma-hotel/",
+"y": 15821,
+"x": 45,
+"w": 300,
+"hh": 49
+},
+{
+"t": "Maldivi all inclusive – 7 noći s letom i transferi",
+"h": "https://travelcentar.ba/ponuda/maldivi-all-inclusive-7-noci/",
+"y": 16354,
+"x": 45,
+"w": 295,
+"hh": 49
+},
+{
+"t": "Sejšeli – 7 noćenja u hotelu STORY Seychelles",
+"h": "https://travelcentar.ba/ponuda/sejseli-7-nocenja-story-seychelles/",
+"y": 16908,
+"x": 45,
+"w": 274,
+"hh": 49
+},
+{
+"t": "Nova godina u Antaliji – 5 noćenja all inclusive",
+"h": "https://travelcentar.ba/ponuda/nova-godina-u-antaliji-5-nocenja-all-inclusive/",
+"y": 17440,
+"x": 45,
+"w": 256,
+"hh": 49
+},
+{
+"t": "Turkish Airlines promocija – povratne aviokarte iz",
+"h": "https://travelcentar.ba/ponuda/turkish-airlines-promocija-povratne-aviokarte-iz-sarajeva/",
+"y": 17973,
+"x": 45,
+"w": 282,
+"hh": 74
+},
+{
+"t": "Kairo – Tamo gdje prošlost postaje doživljaj",
+"h": "https://travelcentar.ba/ponuda/kairo-tamo-gdje-proslost-postaje-dozivljaj/",
+"y": 18530,
+"x": 45,
+"w": 269,
+"hh": 49
+},
+{
+"t": "Vijetnam – Od drevnih ulica do rajskih plaža",
+"h": "https://travelcentar.ba/ponuda/vijetnam-od-drevnih-ulica-do-rajskih-plaza/",
+"y": 19063,
+"x": 45,
+"w": 281,
+"hh": 49
+},
+{
+"t": "Lisabon i Porto – doživite Portugal u 7 dana",
+"h": "https://travelcentar.ba/ponuda/lisabon-i-porto-dozivite-portugal-u-7-dana/",
+"y": 19595,
+"x": 45,
+"w": 253,
+"hh": 49
+},
+{
+"t": "Mauricijus – Vaš privatni raj u Indijskom okeanu",
+"h": "https://travelcentar.ba/ponuda/mauricijus-vas-privatni-raj-u-indijskom-okeanu/",
+"y": 20159,
+"x": 45,
+"w": 295,
+"hh": 49
+},
+{
+"t": "Antalijska regija i Bodrum – Vaše savršeno ljetova",
+"h": "https://travelcentar.ba/ponuda/antalijska-regija-i-bodrum-vase-savrseno-ljetovanje-u-turskoj/",
+"y": 20692,
+"x": 45,
+"w": 279,
+"hh": 74
+},
+{
+"t": "Južna Afrika – Cape Town i safari po Vašoj mjeri",
+"h": "https://travelcentar.ba/ponuda/juzna-afrika-cape-town-i-safari-po-vasoj-mjeri/",
+"y": 21249,
+"x": 45,
+"w": 271,
+"hh": 49
+},
+{
+"t": "Sejšeli – Individualno putovanje iz snova",
+"h": "https://travelcentar.ba/ponuda/sejseli-individualno-putovanje-iz-snova/",
+"y": 21782,
+"x": 45,
+"w": 213,
+"hh": 49
+},
+{
+"t": "Phuket – Premium putovanje po Vašoj mjeri",
+"h": "https://travelcentar.ba/ponuda/phuket-premium-putovanje-po-vasoj-mjeri/",
+"y": 22314,
+"x": 45,
+"w": 297,
+"hh": 49
+},
+{
+"t": "Bali po Vašoj mjeri",
+"h": "https://travelcentar.ba/ponuda/bali-po-vasoj-mjeri/",
+"y": 22847,
+"x": 45,
+"w": 188,
+"hh": 24
+},
+{
+"t": "Maldivi po Vašoj mjeri",
+"h": "https://travelcentar.ba/ponuda/maldivi-po-vasoj-mjeri/",
+"y": 23354,
+"x": 45,
+"w": 223,
+"hh": 24
+},
+{
+"t": "Madrid i Lisabon – individualno putovanje",
+"h": "https://travelcentar.ba/ponuda/madrid-i-lisabon-individualno-putovanje-5-dana/",
+"y": 23862,
+"x": 45,
+"w": 235,
+"hh": 49
+},
+{
+"t": "Madrid i Andaluzija – Španija kreirana samo za Vas",
+"h": "https://travelcentar.ba/ponuda/madrid-i-andaluzija-spanija-kreirana-samo-za-vas/",
+"y": 24394,
+"x": 45,
+"w": 291,
+"hh": 49
+},
+{
+"t": "ZATRAŽI KORPORATIVNU PONUDU",
+"h": "https://travelcentar.ba/poslovna-putovanja/#upit",
+"y": 25284,
+"x": 20,
+"w": 306,
+"hh": 44
+},
+{
+"t": "SVE ŠKOLE",
+"h": "https://travelcentar.ba/skola/",
+"y": 27121,
+"x": 20,
+"w": 135,
+"hh": 44
+},
+{
+"t": "Engleski u Londonu za odrasle 30+ – Wimbledon Scho",
+"h": "https://travelcentar.ba/skola/engleski-u-londonu-za-odrasle-30-wimbledon-school-of-english/",
+"y": 27265,
+"x": 45,
+"w": 279,
+"hh": 65
+},
+{
+"t": "Škola engleskog jezika – Bursa, Turska",
+"h": "https://travelcentar.ba/skola/turska-bursa-skola-stranog-jezika-engleski-jezik/",
+"y": 27560,
+"x": 45,
+"w": 285,
+"hh": 44
+},
+{
+"t": "TELEFON\n+387 33 214 633",
+"h": "tel:+38733214633",
+"y": 28066,
+"x": 20,
+"w": 350,
+"hh": 72
+},
+{
+"t": "WHATSAPP\n+387 61 138 555",
+"h": "https://wa.me/38761138555",
+"y": 28139,
+"x": 20,
+"w": 350,
+"hh": 72
+},
+{
+"t": "VIBER\n+387 61 138 555",
+"h": "viber://chat?number=%2B38761138555",
+"y": 28212,
+"x": 20,
+"w": 350,
+"hh": 72
+},
+{
+"t": "EMAIL\ninfo@travelcentar.ba",
+"h": "mailto:info@travelcentar.ba",
+"y": 28285,
+"x": 20,
+"w": 350,
+"hh": 72
+},
+{
+"t": "+387 33 214 633",
+"h": "tel:+38733214633",
+"y": 29221,
+"x": 205,
+"w": 94,
+"hh": 15
+},
+{
+"t": "",
+"h": "https://travelcentar.ba/",
+"y": 29430,
+"x": 20,
+"w": 149,
+"hh": 60
+},
+{
+"t": "Facebook",
+"h": "https://facebook.com/travelcentarsarajevo",
+"y": 29599,
+"x": 20,
+"w": 44,
+"hh": 44
+},
+{
+"t": "Instagram",
+"h": "https://instagram.com/travelcentar.ba",
+"y": 29599,
+"x": 74,
+"w": 44,
+"hh": 44
+},
+{
+"t": "Daleka putovanja",
+"h": "https://travelcentar.ba/ponuda/kategorija/daleka-putovanja/",
+"y": 29702,
+"x": 20,
+"w": 350,
+"hh": 46
+},
+{
+"t": "Evropska putovanja",
+"h": "https://travelcentar.ba/ponuda/kategorija/evropska-putovanja/",
+"y": 29748,
+"x": 20,
+"w": 350,
+"hh": 46
+},
+{
+"t": "Hoteli",
+"h": "https://travelcentar.ba/ponuda/kategorija/ljetovanja-i-hoteli/",
+"y": 29794,
+"x": 20,
+"w": 350,
+"hh": 46
+},
+{
+"t": "Avio karte",
+"h": "https://travelcentar.ba/ponuda/kategorija/avio-karte/",
+"y": 29839,
+"x": 20,
+"w": 350,
+"hh": 46
+},
+{
+"t": "Škole jezika",
+"h": "https://travelcentar.ba/skola/",
+"y": 29885,
+"x": 20,
+"w": 350,
+"hh": 46
+},
+{
+"t": "O nama",
+"h": "https://travelcentar.ba/o-nama/",
+"y": 29990,
+"x": 20,
+"w": 350,
+"hh": 46
+},
+{
+"t": "Poslovna putovanja",
+"h": "https://travelcentar.ba/poslovna-putovanja/",
+"y": 30036,
+"x": 20,
+"w": 350,
+"hh": 46
+},
+{
+"t": "Blog",
+"h": "https://travelcentar.ba/blog/",
+"y": 30082,
+"x": 20,
+"w": 350,
+"hh": 46
+},
+{
+"t": "Kontakt",
+"h": "https://travelcentar.ba/kontakt/",
+"y": 30127,
+"x": 20,
+"w": 350,
+"hh": 46
+},
+{
+"t": "+387 33 214 633",
+"h": "tel:+38733214633",
+"y": 30306,
+"x": 20,
+"w": 350,
+"hh": 46
+},
+{
+"t": "info@travelcentar.ba",
+"h": "mailto:info@travelcentar.ba",
+"y": 30351,
+"x": 20,
+"w": 350,
+"hh": 46
+},
+{
+"t": "Pišite nam na WhatsApp",
+"h": "https://wa.me/38761138555",
+"y": 768,
+"x": 314,
+"w": 56,
+"hh": 56
+}
+]
